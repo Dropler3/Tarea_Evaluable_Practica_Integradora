@@ -143,3 +143,12 @@ docs/                              Enunciado, guía y evidencias
 ```
 
 Si cambia una dependencia, reconstruye con `docker compose build pipeline` y recrea el panel. Si el generador avisa de datos diferentes, utiliza un nuevo `DATA_ROOT` para el experimento; no borres originales para ocultar el problema.
+
+## Estado de esta copia (alumno)
+
+- Repositorio trabajado localmente en: C:\Users\moure\industrialdata-ut1-guiado.
+- Implementado: src/industrialdata/alumno.py (A1-A6), src/industrialdata/experimentos.py (A7).
+- Pruebas añadidas: 	ests/test_alumno_extra.py (A1/A2/A5).
+- Verificación realizada: pytest -q -> 36 passed; pipeline Docker ejecutado con éxito; repetición/llegada tardía/persistencia comprobadas.
+- Pendiente de personalizar por el alumno: URL de su repositorio propio (template), nombre/fecha en informe, capturas finales, ejecución/interpretación completa de experimentos y vídeo.
+
