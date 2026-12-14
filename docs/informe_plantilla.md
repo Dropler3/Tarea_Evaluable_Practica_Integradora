@@ -1,6 +1,6 @@
 # Informe técnico de IndustrialData
 
-Alumno, fecha, URL del repositorio personal y commit o etiqueta: **[COMPLETAR ALUMNO]**, 2026-12-10, **[URL REPO PERSONAL]**, **[COMMIT/TAG]**.
+Alumno, fecha, URL del repositorio personal y commit o etiqueta: **[COMPLETAR ALUMNO]**, 2026-12-10, https://github.com/Dropler3/Tarea_Evaluable_Practica_Integradora, **0785239**.
 
 Extensión final objetivo: 6–10 páginas sin anexos. Este documento resume el trabajo realizado sobre la plantilla guiada.
 
